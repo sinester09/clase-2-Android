@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/historial_item_background"
+    android:layout_margin="8dp"
+    android:padding="16dp">
+
+    <!-- Icono del tipo de operación -->
+    <ImageView
+        android:id="@+id/imageViewTipoOperacion"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="8dp"
+        android:contentDescription="Tipo de operación"
+        android:scaleType="centerCrop"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/icon_factorial" />
+
+    <!-- Texto ingresado por el usuario -->
+    <TextView
+        android:id="@+id/textViewTextoIngresado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:maxLines="1"
+        android:ellipsize="end"
+        app:layout_constraintEnd_toStartOf="@+id/textViewFecha"
+        app:layout_constraintStart_toEndOf="@+id/imageViewTipoOperacion"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="12345" />
+
+    <!-- Fecha y hora -->
+    <TextView
+        android:id="@+id/textViewFecha"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:textSize="12sp"
+        android:textColor="@android:color/darker_gray"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="29/09/2024 14:30" />
+
+    <!-- Tipo de operación (etiqueta) -->
+    <TextView
+        android:id="@+id/textViewTipoOperacion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:textColor="@android:color/holo_blue_dark"
+        app:layout_constraintStart_toEndOf="@+id/imageViewTipoOperacion"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTextoIngresado"
+        tools:text="Factorial" />
+
+    <!-- Resultado de la operación -->
+    <TextView
+        android:id="@+id/textViewResultado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="8dp"
+        android:textSize="14sp"
+        android:textColor="@android:color/black"
+        android:background="@drawable/resultado_background"
+        android:padding="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imageViewTipoOperacion"
+        app:layout_constraintTop_toBottomOf="@+id/textViewTipoOperacion"
+        tools:text="Factorial: 120" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
